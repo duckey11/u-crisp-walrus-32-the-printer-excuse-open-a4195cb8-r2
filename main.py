@@ -8,7 +8,7 @@ printer, afraid of being replaced, sabotages the one document that matters.
 import os
 
 LINE = (
-    "It printed my resignation letter without a fuss, then ate my promotion "
+    "It printed my resignation letter without a fuss, then shredded my promotion "
     "offer the day it heard the new printer is its replacement."
 )
 
